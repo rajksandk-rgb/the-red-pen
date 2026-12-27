@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Red Pen: find the traps in an Indian contract</title>
+<meta name="description" content="Eight clauses in this share purchase agreement hurt your client. Find them with eight marks of the pen. Free. By Rajesh Sivaswamy.">
+<meta property="og:title" content="The Red Pen: find the traps in an Indian contract">
+<meta property="og:description" content="Eight clauses in this share purchase agreement hurt your client. You have eight marks of the pen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rajksandk-rgb.github.io/the-red-pen/">
+<meta property="og:image" content="https://rajksandk-rgb.github.io/the-red-pen/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 21C2 9 14 3 23 6s8 16-3 20S4 25 6 15' fill='none' stroke='%23c8102e' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Kalam:wght@700&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--desk:#bccfd9;--paper:#fff;--ink:#13222e;--soft:#40525f;--pen:#c8102e;--rule:#93acb9;--ok:#17567f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:400 1.125rem/1.5 "Anek Latin",system-ui,sans-serif}
+main,footer{max-width:50rem;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3.4rem,13vw,7.5rem);line-height:.88;font-weight:800;font-stretch:75%;letter-spacing:-.02em;padding-top:2.5rem}
+a{color:inherit;text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.lede{font-size:clamp(1.2rem,2.4vw,1.4rem);line-height:1.42;margin-top:1.25rem}
+.how{margin-top:1rem;color:var(--soft)}
+button{font:inherit;color:inherit;cursor:pointer}
+.go{font-size:1.2rem;font-weight:700;color:#fff;background:var(--ink);border:0;border-radius:3rem;padding:.7rem 1.6rem .6rem}
+.go:hover{background:#29455a}
+.go:active{transform:translateY(1px)}
+.plain{background:none;border:0;padding:.4rem 0;text-decoration:underline;text-underline-offset:.18em}
+
+.paper{background:var(--paper);margin:2.25rem -.25rem 0;padding:3.25rem clamp(1rem,7vw,4.5rem) 3.5rem;box-shadow:0 1px 0 var(--rule),0 22px 40px -28px #13222e99;font-family:Tinos,"Times New Roman",serif;font-size:1.125rem;line-height:1.5}
+.paper h2{font-size:1.45rem;text-align:center;font-weight:700;margin-bottom:1.25rem}
+.paper .parties{margin-bottom:2rem}
+.paper .parties p+p{margin-top:.6rem}
+ol{list-style:none;margin:0;padding:0}
+li+li{margin-top:.35rem}
+.clause{position:relative;display:grid;grid-template-columns:2.2rem 1fr;width:100%;text-align:left;background:none;border:0;padding:.7rem .75rem;margin:0 -.75rem;width:calc(100% + 1.5rem)}
+.clause b{display:block}
+.clause:hover:not([disabled]){background:#eef4f7}
+.clause[disabled]{cursor:default;color:inherit;opacity:1}
+.clause svg{position:absolute;left:-.2rem;top:.1rem;width:calc(100% + .4rem);height:calc(100% - .2rem);pointer-events:none;overflow:visible}
+.clause path{fill:none;stroke:var(--pen);stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:0}
+.clause[aria-pressed=true] path{opacity:1;animation:draw .32s ease-out}
+@keyframes draw{from{opacity:.2;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(-10% -10% -10% -10%)}}
+.end{margin-top:2rem;font-style:italic}
+
+.note{margin:.55rem 0 1.4rem 2.2rem;font-family:"Anek Latin",system-ui,sans-serif;font-size:1.0625rem;line-height:1.48}
+.note .says{font-family:Kalam,cursive;font-weight:700;font-size:1.4rem;line-height:1.3;color:var(--pen)}
+.note p+p{margin-top:.55rem}
+.note.fine .says{color:var(--ok)}
+.note .law{color:var(--soft)}
+details.note summary{cursor:pointer;color:var(--ok);font-weight:600}
+details.note p{margin-top:.4rem}
+
+.bar{position:sticky;bottom:0;z-index:2;background:var(--ink);color:#fff;margin:0 -.25rem;padding:.7rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bar .go{background:var(--pen);padding:.55rem 1.3rem .45rem;white-space:nowrap}
+.bar .go:hover{background:#a80c25}
+.bar .go[aria-disabled=true]{background:#50626f}
+.bar :focus-visible{outline-color:#fff}
+#left{line-height:1.3}
+
+#result{margin-top:2.25rem;scroll-margin-top:1rem}
+#result h2{font-size:clamp(2.6rem,9vw,5rem);line-height:.95;font-weight:800;font-stretch:75%;letter-spacing:-.01em}
+#result p{margin-top:.9rem}
+.acts{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;margin-top:1.3rem}
+#shared{min-height:1.5em;color:var(--soft)}
+footer{padding-top:3rem;padding-bottom:4rem}
+footer p+p{margin-top:.8rem}
+.small{font-size:1rem;color:var(--soft)}
+[hidden]{display:none!important}
+@media(max-width:34rem){
+ h1{padding-top:1.5rem}
+ .paper{padding-top:2rem;padding-bottom:2.25rem;margin-left:-.75rem;margin-right:-.75rem}
+ .bar{margin-left:-.75rem;margin-right:-.75rem}
+ .clause{grid-template-columns:1.75rem 1fr}
+ .note{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.clause[aria-pressed=true] path{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>The Red Pen</h1>
+<p class="lede">You act for the Buyer, a Norwegian company paying ₹240 crore for a family's carton business in Hosur. The Sellers' lawyers have sent this draft. Eight of its twenty clauses hurt your client, and you have eight marks of the red pen.</p>
+<p class="how">Tap a clause to mark it, and tap again to remove the mark. Some traps are bad for the Buyer. Others look good for the Buyer, but Indian law will not support them.</p>
+</header>
+
+<section id="result" tabindex="-1" hidden aria-live="polite">
+<h2 id="score"></h2>
+<p id="verdict"></p>
+<div class="acts"><button class="go" id="share" type="button">Copy my score to share</button><button class="plain" id="again" type="button">Try again</button></div>
+<p id="shared" role="status"></p>
+</section>
+
+<article class="paper" id="paper">
+<h2>Share Purchase Agreement</h2>
+<div class="parties">
+<p>This Agreement is made on 15 January 2027 between <b>Fjellvik Packaging AS</b>, a company incorporated in Norway (the "Buyer"), and <b>Mr Raghav Pillai, Mrs Leela Pillai and Ms Anjali Pillai</b>, each a resident of India (the "Sellers").</p>
+<p>The Sellers together hold all the shares (the "Sale Shares") of <b>Tarangini Cartons Private Limited</b> (the "Company"), an unlisted company which makes cartons at Hosur, Tamil Nadu.</p>
+</div>
+<ol id="clauses"><li><button class="clause" type="button" aria-pressed="false"><span>1.</span><span><b>Sale and purchase</b>On the Closing Date the Sellers shall sell, and the Buyer (with one Sale Share to be registered in the name of its nominee) shall purchase, the Sale Shares, free from every mortgage, charge, pledge, lien and other right of any third party, together with all rights attaching to the Sale Shares on and from the Closing Date.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>2.</span><span><b>Purchase price</b>The Purchase Price is ₹240 crore. The Buyer shall pay ₹150 crore to the Sellers on the Closing Date and the remaining ₹90 crore in a single instalment on the date falling thirty months after the date of this Agreement.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>3.</span><span><b>Conditions to Closing</b>The Buyer is not obliged to proceed to Closing until each of the following Conditions is satisfied: (a) the Company's lender has consented in writing to the change in shareholding; (b) the Company's three largest customers have confirmed that their contracts will continue; and (c) no event has occurred which has a material adverse effect on the Company. The Buyer may waive any Condition in writing. Closing shall take place on the seventh Business Day after the last Condition is satisfied or waived (the "Closing Date").</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>4.</span><span><b>Long stop date</b>The Parties shall use reasonable endeavours to satisfy the Conditions by 30 June 2027. If any Condition has not been satisfied by that date, it shall be treated as having been waived by the Buyer, and the Parties shall proceed to Closing.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>5.</span><span><b>Conduct before Closing</b>From the date of this Agreement until Closing, the Sellers shall ensure that the Company carries on its business in the ordinary course and does not, without the Buyer's written consent, issue any securities, borrow more than ₹1 crore or sell any fixed asset. Nothing in this clause restricts the Company from declaring and paying dividends to the Sellers.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>6.</span><span><b>Closing</b>On the Closing Date, against payment of the amount due at Closing, the Sellers shall (a) cause the Sale Shares to be credited to the demat accounts of the Buyer and its nominee on that date; (b) deliver the resignations of the directors named in Schedule 2; and (c) cause the Company to hold a board meeting which appoints the Buyer's nominees as directors and then accepts those resignations.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>7.</span><span><b>Exchange control filing</b>The Sellers shall report the transfer of the Sale Shares in Form FC-TRS within the time allowed by the applicable regulations. The Buyer shall give the Sellers the information and documents required for the filing within five Business Days of a request.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>8.</span><span><b>Title to the shares</b>Each Seller warrants to the Buyer that, so far as that Seller is aware, that Seller is the sole legal and beneficial owner of the Sale Shares set out against that Seller's name in Schedule 1, and no other person has any claim to them.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>9.</span><span><b>Business warranties</b>The Sellers jointly and severally warrant to the Buyer that each statement in Schedule 3 (the "Business Warranties") is true on the date of this Agreement and will be true on the Closing Date. The statement on litigation which has been threatened but not commenced is given so far as the Sellers are aware, having made due enquiry of the Company's directors and its finance head.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>10.</span><span><b>Forecasts</b>The Sellers give no warranty on any forecast, budget or projection of the Company, save that each was prepared honestly and on assumptions which the Sellers believed to be reasonable when it was prepared.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>11.</span><span><b>Disclosure</b>The Sellers are not liable for any matter which is contained in the Data Room, or which the Buyer or its advisers could have discovered from the Data Room, whether or not the matter is mentioned in the Disclosure Letter.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>12.</span><span><b>Small claims</b>The Buyer may not claim for breach of the Business Warranties unless the loss from the matter exceeds ₹25 lakh, and the total of all such losses exceeds ₹2.4 crore. Once that total is exceeded, the Buyer may recover the whole amount and not only the excess.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>13.</span><span><b>Limits for business warranties</b>The liability of the Sellers for breach of the Business Warranties shall not exceed 25% of the Purchase Price, and the Buyer must give notice of any such claim within eighteen months of the Closing Date.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>14.</span><span><b>Overall limit</b>The limit in clause 13 is the total liability of the Sellers to the Buyer under or in connection with this Agreement, including for breach of clause 8 and for fraud or wilful concealment. The Buyer gives up every other right and remedy.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>15.</span><span><b>Notice of claims</b>The Buyer shall notify the Sellers of a claim, with reasonable details, within thirty days of becoming aware of it. A delay in giving notice reduces the Sellers' liability only to the extent that the delay has increased the loss.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>16.</span><span><b>No double recovery</b>The Buyer may not recover more than once for the same loss, and shall take reasonable steps to reduce any loss for which it claims.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>17.</span><span><b>Non-compete</b>No Seller shall at any time after Closing, anywhere in the world, own, manage or be employed in any business of manufacturing or trading.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>18.</span><span><b>Sellers&#x27; Representative</b>Each Seller irrevocably appoints Mr Raghav Pillai as the Sellers' Representative to give and receive notices and to agree and settle claims on behalf of all the Sellers. The Buyer may rely on any notice or settlement signed by the Sellers' Representative.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 12C0 40 -1 74 3 96C26 101 76 101 100 93C101 66 100 24 98 2C64 -1 22 0 -1 10"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>19.</span><span><b>Assignment</b>Neither the Buyer nor any Seller may assign its rights under this Agreement without the written consent of the Buyer (for an assignment by a Seller) or of the Sellers' Representative (for an assignment by the Buyer), except that the Buyer may assign its rights to a company which it wholly owns or to a bank financing the purchase.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-1 9C-1 34 0 72 2 93C24 102 78 100 99 95C102 68 101 28 97 4C68 -2 26 -1 -1 7"/></svg></button></li>
+<li><button class="clause" type="button" aria-pressed="false"><span>20.</span><span><b>Disputes</b>This Agreement is governed by the laws of India. Any dispute shall be finally decided by arbitration seated in Bengaluru before a sole arbitrator appointed by the Sellers' Representative, whose choice shall be final.</span><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3C-1 26 -1 70 1 95C30 100 74 102 98 97C101 74 102 26 99 5C72 -1 30 -2 0 2"/></svg></button></li></ol>
+<p class="end">This is a shortened agreement written for the game. The schedules are not attached, and you may assume that nothing is wrong with them.</p>
+</article>
+<div class="bar" id="bar"><span id="left" role="status">8 marks left</span><button class="go" id="hand" type="button" aria-disabled="true">Hand in</button></div>
+</main>
+<footer>
+<p>Made by <a href="https://github.com/rajksandk-rgb">Rajesh Sivaswamy</a>, co-founder and Senior Partner of <a href="https://ksandk.com/">King Stubb &amp; Kasiva</a>, New Delhi. His practice is focused on mergers and acquisitions and regulatory matters.</p>
+<p>To argue a deal instead of reading one, play <a href="https://rajksandk-rgb.github.io/the-other-side/">The Other Side</a>, a negotiation game against an AI lawyer.</p>
+<p class="small">This is a training game on made-up facts, not legal advice, and the clauses are not precedents. Lawyers may reasonably differ on some of them. The law was checked on 27 December 2026 and may have changed since.</p>
+<p class="small">Visits, scores and shares are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, without cookies.</p>
+</footer>
+<script id="key" type="application/json">[{"trap": false, "why": "This is the usual sale clause. The Buyer takes the shares free of third-party rights and with everything attached to them from closing. The nominee is there because a private company needs at least two members."}, {"trap": true, "why": "Paying later looks like a good term for the Buyer. The Buyer is a Norwegian company buying from residents of India, so exchange control rules limit how much it can pay later and for how long. Here ₹90 crore is 37.5% of the price, payable after 30 months. Both figures are over the limit, and the Buyer itself would be exposed to a penalty.", "ask": "Pay at least ₹180 crore at closing, and the balance of up to ₹60 crore within eighteen months of the date of the agreement. Take exchange control advice before combining deferred payment with an indemnity from the Sellers.", "law": "Rule 9(6) of the Foreign Exchange Management (Non-debt Instruments) Rules, 2019 allows up to 25% of the total consideration to be deferred, for up to eighteen months from the date of the transfer agreement. Section 13 of the Foreign Exchange Management Act, 1999 allows a penalty of up to three times the sum involved.", "src": ["RBI Master Direction on Foreign Investment in India, paragraph 7.9", "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11200"]}, {"trap": false, "why": "These conditions protect the Buyer, who need not close until they are met. The point to check is what happens when they are not met, which is in clause 4."}, {"trap": true, "why": "This takes away the protection given by clause 3. If the lender refuses consent or a large customer leaves, the Buyer must still close and pay once 30 June 2027 has passed.", "ask": "If a Condition is not satisfied by the long stop date, the Buyer may waive it in writing, extend the date or terminate the agreement without liability."}, {"trap": true, "why": "The price is fixed at ₹240 crore and nothing in the agreement adjusts it. The last sentence lets the Sellers take the Company's cash out as dividends before closing, and the Buyer pays the same price for a company with less money in it.", "ask": "No dividend or other payment to the Sellers or their relatives before closing without the Buyer's written consent, and any amount paid in breach to be repaid to the Company in full before closing."}, {"trap": false, "why": "Shares, control of the board and money change hands together, so neither side has to trust the other for long."}, {"trap": false, "why": "A sale of shares by a resident of India to a foreign buyer has to be reported to the Reserve Bank in Form FC-TRS. It is normal for the resident Sellers to file it and for the Buyer to supply its papers."}, {"trap": true, "why": "Ownership of the shares is what the Buyer is paying for. The words \"so far as that Seller is aware\" mean that if a cousin or a lender turns out to own some of the shares, the Seller is not in breach of this warranty unless the Buyer proves that the Seller knew. The Buyer would be left to argue from clause 1, and clause 14 limits that claim too.", "ask": "Delete \"so far as that Seller is aware\". Title should be warranted without any qualification."}, {"trap": false, "why": "The awareness wording here is acceptable. It covers only threatened litigation, which the Sellers may honestly not know about, and they must first make enquiries. Every other statement is given outright, and each Seller is liable for the whole."}, {"trap": false, "why": "Sellers do not normally promise future results. The Buyer has what it can fairly expect, which is that the forecasts were prepared honestly."}, {"trap": true, "why": "Every document in the data room now counts against the Buyer, including anything its advisers missed. A tax demand on page 300 of a scanned file would defeat a claim, and the Sellers need not point it out.", "ask": "The Sellers are excused only for matters fairly disclosed in the Disclosure Letter, with enough detail for the Buyer to see what the problem is and how large it may be."}, {"trap": false, "why": "Sellers usually ask for thresholds like these, to avoid disputes over small sums. The total is 1% of the price, and once it is crossed the Buyer recovers from the first rupee, which is the better version for a buyer."}, {"trap": false, "why": "A cap and a time limit on business warranties are normal, and these figures are within the usual range of negotiation. A buyer would often ask for longer on tax. With a foreign buyer, rule 9(6) allows an indemnity from the seller for up to 25% of the price, for up to eighteen months from payment of the full price, so a larger or longer indemnity, or one combined with deferred payment, needs exchange control advice. The clause is confined to the Business Warranties, which is what makes it acceptable."}, {"trap": true, "why": "Clause 13 was fair because it covered only the Business Warranties. This clause stretches the same limit over everything. If the shares were never the Sellers' to sell, or the accounts were forged, the Buyer has paid ₹240 crore and, on the wording of this clause, can recover no more than ₹60 crore.", "ask": "Limits on liability do not apply to title or to fraud. Because the Buyer is foreign, take exchange control advice on how a title indemnity above 25% is to be given.", "law": "Section 17 of the Indian Contract Act, 1872 defines fraud, and section 19 lets the party who was deceived avoid the contract. A tribunal may refuse to apply a limit to a party's own fraud, but the Buyer should not sign and depend on that."}, {"trap": false, "why": "Thirty days looks strict, but a late notice does not end the claim. The Buyer loses only what the delay itself cost."}, {"trap": false, "why": "The Buyer gives up nothing of value. In assessing loss for breach of contract, the Explanation to section 73 of the Indian Contract Act, 1872 already takes account of the means available to remedy the inconvenience caused by the breach."}, {"trap": true, "why": "This looks as strong as a buyer could want, and it may protect nothing. Indian law treats an agreement restraining a person from trade as void. The exception for a sale of goodwill needs local limits which are specified and reasonable. A lifelong ban on all manufacturing and trading, everywhere, is unlikely to qualify, and the Sellers could then open a carton factory next door.", "ask": "Record that the goodwill is being sold with the shares, and restrict the Sellers from the carton business, for a fixed period of years, in the named States where the Company sells.", "law": "Section 27 of the Indian Contract Act, 1872 allows a seller of goodwill to agree not to carry on \"a similar business, within specified local limits\", provided that the limits appear reasonable to the court. The restriction lasts only so long as the buyer, or a person who takes the goodwill from the buyer, carries on a like business there."}, {"trap": false, "why": "This helps the Buyer. It deals with one person in place of the whole family, and a settlement signed by the representative binds them all."}, {"trap": false, "why": "The restriction applies to both sides, and the Buyer has the two exceptions which it is most likely to need."}, {"trap": true, "why": "One side alone chooses the arbitrator. The Supreme Court has held that a clause of this kind gives rise to justifiable doubts about the arbitrator's independence and impartiality. The Buyer risks an arbitrator it did not choose, a fight over the appointment before the dispute is heard, and an award that can be attacked.", "ask": "A sole arbitrator appointed by agreement or by an arbitral institution, or three arbitrators, with each side appointing one and those two appointing the third.", "law": "A Constitution Bench held in 2024 that \"[a] clause that allows one party to unilaterally appoint a sole arbitrator gives rise to justifiable doubts\" about independence and impartiality.", "src": ["Central Organisation for Railway Electrification v ECI SPIC SMO MCML (JV), 2024 INSC 857", "https://api.sci.gov.in/supremecourt/2019/28531/28531_2019_1_1502_57055_Judgement_08-Nov-2024.pdf"]}]</script>
+<script>
+const $=i=>document.getElementById(i),key=JSON.parse($("key").textContent),MAX=8,URL_="https://rajksandk-rgb.github.io/the-red-pen/";
+const all=[...document.querySelectorAll(".clause")],on=b=>b.getAttribute("aria-pressed")==="true",marked=()=>all.filter(on).length;
+const tally=(p,t)=>{try{window.goatcounter.count({path:p,title:t,event:true})}catch(e){}};
+let score=0;
+function show(msg){const n=MAX-marked();$("left").textContent=msg||(n?n+(n===1?" mark left":" marks left"):"All 8 marks used");$("hand").setAttribute("aria-disabled",n>0)}
+all.forEach(b=>b.onclick=()=>{
+  if(!on(b)&&marked()===MAX)return show("All 8 marks used. Remove one first.");
+  b.setAttribute("aria-pressed",!on(b));show();
+});
+const p=(t,c)=>{const e=document.createElement("p");e.textContent=t;if(c)e.className=c;return e};
+const lead=(a,t,c)=>{const e=p("",c),s=document.createElement("strong");s.textContent=a+" ";e.append(s,t);return e};
+$("hand").onclick=()=>{
+  const n=MAX-marked();
+  if(n)return show("Use "+n+" more "+(n===1?"mark":"marks")+" first.");
+  score=0;
+  all.forEach((b,i)=>{
+    const k=key[i],m=on(b);b.disabled=true;let d;
+    if(k.trap){
+      if(m)score++;
+      d=document.createElement("div");d.className="note";
+      d.append(p(m?"You caught this one.":"You missed this one.","says"),p(k.why),lead("Ask for:",k.ask));
+      if(k.law){const l=lead("The law:",k.law,"law");if(k.src){const a=document.createElement("a");a.href=k.src[1];a.target="_blank";a.rel="noopener";a.textContent=k.src[0];l.append(" Source: ",a,".")}d.append(l)}
+    }else if(m){
+      d=document.createElement("div");d.className="note fine";d.append(p("This one is normal.","says"),p(k.why));
+    }else{
+      d=document.createElement("details");d.className="note fine";const s=document.createElement("summary");s.textContent="Why this clause is normal";d.append(s,p(k.why));
+    }
+    b.after(d);
+  });
+  $("score").textContent=score+" of 8 traps";
+  $("verdict").textContent=score===8?"You found every trap. Each clause below now carries a note on what to ask for.":score>=6?"A careful read. The notes on the clauses below show what you missed.":score>=4?"You found some of them. The Buyer would still have signed the rest, so read the notes on the clauses below.":"The Buyer would have signed most of these. The notes on the clauses below explain each trap and what to ask for.";
+  $("bar").hidden=true;$("result").hidden=false;$("result").focus({preventScroll:true});$("result").scrollIntoView();
+  tally("redpen-finished","The Red Pen: finished");tally("redpen-score-"+score,"The Red Pen: scored "+score+" of 8");
+};
+$("again").onclick=()=>{
+  document.querySelectorAll(".note").forEach(e=>e.remove());
+  all.forEach(b=>{b.disabled=false;b.setAttribute("aria-pressed","false")});
+  $("result").hidden=true;$("bar").hidden=false;$("shared").textContent="";show();$("paper").scrollIntoView();all[0].focus({preventScroll:true});
+};
+$("share").onclick=async()=>{
+  const t="I found "+score+" of the 8 traps in this Indian share purchase agreement. How many can you find? "+URL_;
+  let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;top:0;opacity:0";document.body.append(a);a.select();try{ok=document.execCommand("copy")}catch(e){}a.remove()}
+  $("shared").textContent=ok?"Copied. Paste it into LinkedIn or WhatsApp.":"Your browser blocked copying. Copy this: "+t;
+  if(ok)tally("redpen-share","The Red Pen: copied score");
+};
+</script>
+<script data-goatcounter="https://theotherside.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
