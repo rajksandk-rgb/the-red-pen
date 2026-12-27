@@ -4,7 +4,7 @@ A game for lawyers and law students. You act for the buyer in an Indian share pu
 
 Play it here: https://rajksandk-rgb.github.io/the-red-pen/
 
-It runs in the browser and is free. After you hand in, each clause carries a note on what is wrong with it, the law behind it and what to ask for.
+In round one you read the client's email and mark the traps. In round two you choose the wording to send back for each one. At the end you see what each clause would have cost the client, a score out of 16, and the whole draft with notes, including the law where a legal rule applies. It runs in the browser and is free.
 
 The deal and the parties are invented. The game is for training and is not legal advice, and the clauses are not precedents. The law was checked on 27 December 2026.
 
